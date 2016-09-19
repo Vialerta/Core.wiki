@@ -1,1 +1,1 @@
-Welcome to the core wiki!
+Welcome to wiki about the heart of Vialerta's System!
