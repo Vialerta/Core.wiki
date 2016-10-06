@@ -1,5 +1,5 @@
 ##What is LAMP?
-LAMP stack is a group of open source software used to get web servers up and running. The acronym stands for Linux, Apache, MySQL, and PHP. 
+LAMP stack is a group of open source software used to get web servers up and running. The acronym stands for Linux, Apache, MySQL, and PHP. The data is stored in a MySQL database, and dynamic content is processed by PHP7.
 The steps requires the user to have root privileges on your VPS. In this case... on Ubuntu Server.
 
 ***
@@ -29,5 +29,7 @@ To install MySQL, back on terminal and type in these commands:
 
 `sudo apt-get install mysql-server libapache2-mod-auth-mysql php7.0-mysql`
 
-This should install PHP without any problems. We'll test this in a moment.
-In most cases, we'll want to modify the way that Apache serves files when a directory is requested. Currently, if a user requests a directory from the server, Apache will first look for a file called index.html. We want to tell our web server to prefer PHP files, so we'll make Apache look for an index.php file first.
+During the installation, MySQL will ask you to set a root password. If you miss the chance to set the password while the program is installing, it is very easy to set the password later from within the MySQL shell.
+Once you have installed MySQL, we should activate it with this command:
+
+`sudo mysql_install_db`
