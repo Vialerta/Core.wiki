@@ -1,5 +1,5 @@
 #What is LAMP?
-LAMP stack is a group of open source software used to get web servers up and running. The acronym stands for Linux, Apache, MySQL, and PHP. The data is stored in a MySQL database, and dynamic content is processed by PHP7.
+**LAMP** stack is a group of open source software used to get web servers up and running. The acronym stands for Linux, Apache, MySQL, and PHP. The data is stored in a MySQL database, and dynamic content is processed by PHP7.
 The steps requires the user to have root privileges on your VPS. In this case... on Ubuntu Server.
 
 ***
@@ -85,5 +85,21 @@ like...
 
 `sudo apt -y install php7.0-mysql php7.0-curl php7.0-gd php7.0-intl php-pear php-imagick php7.0-imap php7.0-mcrypt php-memcache  php7.0-pspell php7.0-recode php7.0-sqlite3 php7.0-tidy php7.0-xmlrpc php7.0-xsl php7.0-mbstring php-gettext`
 
+## Step 4: It's Work?
+Although LAMP is installed, we can still take a look and see the components online by creating a quick php info page.
+To set this up, first create a new file:
+
+`sudo nano /var/www/info.php`
+
+Add in the following line:
+
+`<?php phpinfo(); ?>`
+
+Then Save and Exit.
+
+Restart apache again... so that all of the changes take effect.
+Finish up by visiting your php info page (make sure you replace the example ip address with your correct one):
+
+`http://localhost/info.php`
 
 Congratulations! You now have a LAMP stack!
